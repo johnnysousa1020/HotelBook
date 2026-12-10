@@ -1,0 +1,132 @@
+.hotel-card{
+    min-width: 300px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(7, 20, 38, 0.08);
+    transition: 0.3s;
+}
+
+.hotel-card:hover{
+    transform: translateY(-5px);
+}
+
+.hotel-image{
+    position: relative;
+}
+
+.hotel-image img{
+    width: 100%;
+    height: 190px;
+    display: block;
+    object-fit: cover;
+}
+
+.favorite-button{
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.hotel-content{
+    padding: 18px;
+}
+
+.hotel-rating{
+    color: #1769ff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hotel-rating span{
+    color: #8491a3;
+    margin-left: 4px;
+}
+
+.hotel-content h3{
+    margin-top: 8px;
+    font-size: 19px;
+    color: #071426;
+}
+
+.hotel-location{
+    margin-top: 6px;
+    color: #718096;
+    font-size: 13px;
+}
+
+.hotel-amenities{
+    display: flex;
+    gap: 6px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.hotel-amenities span{
+    padding: 5px 8px;
+    background: #f1f5f9;
+    border-radius: 6px;
+    color: #5d6b7d;
+    font-size: 11px;
+}
+
+.hotel-footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hotel-footer small{
+    display: block;
+    color: #8491a3;
+    font-size: 11px;
+}
+
+.hotel-footer strong{
+    display: inline-block;
+    margin-top: 3px;
+    margin-right: 3px;
+    color: #071426;
+    font-size: 18px;
+}
+
+.hotel-button{
+    border: none;
+    background: #1769ff;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    .hotel-card {
+        min-width: 270px;
+        max-width: 270px;
+    }
+
+    .hotel-image img {
+        height: 165px;
+    }
+
+    .hotel-content {
+        padding: 15px;
+    }
+
+    .hotel-content h3 {
+        font-size: 17px;
+    }
+
+    .hotel-footer strong {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,613 @@
+
+/* ========================================
+   CENTRAL DE AJUDA - HOTELBOOK
+======================================== */
+
+.help-page {
+  --help-navy: #071a35;
+  --help-blue: #102e55;
+  --help-gold: #e5ad32;
+  --help-gold-light: #fff0c9;
+  --help-text: #17243a;
+  --help-muted: #64748b;
+  --help-border: #e1e6ee;
+
+  width: 100%;
+  color: var(--help-text);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ========================================
+   BANNER PRINCIPAL
+======================================== */
+
+.help-hero {
+  min-height: 310px;
+  padding: 30px 34px;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 20, 43, 0.98) 0%,
+      rgba(8, 30, 62, 0.88) 48%,
+      rgba(8, 30, 62, 0.18) 100%
+    ),
+    url("../../assets/offers/offers-banner.jpg") center 55% / cover;
+
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.help-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.help-title-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 15px;
+
+  background: var(--help-gold);
+  color: var(--help-navy);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.help-brand {
+  display: block;
+  margin-bottom: 4px;
+
+  color: var(--help-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.help-heading h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.help-heading p {
+  color: #dce5f1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.help-search-area {
+  max-width: 780px;
+  width: 100%;
+  margin: 24px auto 0;
+}
+
+.help-search-area h2 {
+  font-size: 27px;
+  margin-bottom: 18px;
+}
+
+.help-search {
+  width: 100%;
+  min-height: 54px;
+  padding: 6px 7px 6px 17px;
+  border-radius: 11px;
+
+  background: #ffffff;
+  color: #26354c;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.help-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: #17243a;
+  font-size: 13px;
+}
+
+.help-search input::placeholder {
+  color: #8792a3;
+}
+
+.help-search button {
+  min-height: 42px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 8px;
+
+  background: var(--help-gold);
+  color: var(--help-navy);
+
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.help-search button:hover {
+  background: #f5c454;
+  transform: translateY(-1px);
+}
+
+/* ========================================
+   TÍTULOS DAS SEÇÕES
+======================================== */
+
+.help-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.help-section-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+
+  color: var(--help-gold);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.help-section-heading h2 {
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.help-section-heading p {
+  color: var(--help-muted);
+  font-size: 12px;
+}
+
+/* ========================================
+   CATEGORIAS DE AJUDA
+======================================== */
+
+.help-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.help-topic-card {
+  min-width: 0;
+  min-height: 260px;
+  padding-bottom: 16px;
+  position: relative;
+
+  background: #ffffff;
+  border: 1px solid var(--help-border);
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(15, 35, 65, 0.07);
+  transition: 0.25s;
+}
+
+.help-topic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(15, 35, 65, 0.13);
+}
+
+.help-topic-image {
+  width: 100%;
+  height: 110px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.help-image-reservations {
+  background-image: url("../../assets/help/reservas.jpg");
+}
+
+.help-image-payments {
+  background-image: url("../../assets/help/pagamentos.jpg");
+  background-position: 30% center;
+}
+
+.help-image-cancellations {
+  background-image: url("../../assets/help/cancelamentos.jpg");
+  background-position: 70% center;
+}
+
+.help-image-support {
+  background-image: url("../../assets/help/suporte.jpg");
+  background-position: right center;
+}
+
+.help-topic-title {
+  min-height: 52px;
+  padding: 10px 13px;
+  margin: -25px 0 0;
+  position: relative;
+
+  background: var(--help-navy);
+  color: #ffffff;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.help-topic-title svg {
+  flex-shrink: 0;
+  color: var(--help-gold);
+}
+
+.help-topic-title h3 {
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.help-topic-card > p {
+  padding: 12px 15px 30px;
+
+  color: #35435a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.help-topic-card > button {
+  width: 29px;
+  height: 29px;
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: var(--help-gold);
+  color: var(--help-navy);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.help-topic-card > button:hover {
+  background: #f5c454;
+  transform: translateX(3px);
+}
+
+/* ========================================
+   PERGUNTAS FREQUENTES
+======================================== */
+
+.help-faq {
+  padding-top: 5px;
+}
+
+.help-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.help-faq-item {
+  background: #ffffff;
+  border: 1px solid var(--help-border);
+  border-radius: 12px;
+  overflow: hidden;
+
+  box-shadow: 0 2px 7px rgba(15, 35, 65, 0.04);
+}
+
+.help-faq-item summary {
+  min-height: 48px;
+  padding: 13px 18px;
+  list-style: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  color: var(--help-text);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.help-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.help-faq-item summary svg {
+  flex-shrink: 0;
+  color: var(--help-navy);
+  transition: transform 0.25s;
+}
+
+.help-faq-item[open] summary {
+  background: var(--help-gold-light);
+}
+
+.help-faq-item[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.help-faq-item > p {
+  padding: 12px 20px 16px;
+
+  color: #40516a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   BANNER DE CONTATO
+======================================== */
+
+.help-contact {
+  min-height: 160px;
+  padding: 25px 30px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 20, 43, 0.45),
+      rgba(5, 20, 43, 0.97) 35%
+    ),
+    url("../../assets/offers/offers-banner.jpg") center / cover;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.help-contact-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+
+  color: var(--help-gold);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.help-contact-text {
+  flex: 1;
+}
+
+.help-contact-text h2 {
+  margin-bottom: 9px;
+  font-size: 24px;
+}
+
+.help-contact-text p {
+  max-width: 430px;
+  color: #dce5f1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.help-contact-button {
+  min-height: 48px;
+  padding: 0 18px;
+  border: 2px solid var(--help-gold);
+  border-radius: 9px;
+
+  background: transparent;
+  color: var(--help-gold);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.help-contact-button:hover {
+  background: var(--help-gold);
+  color: var(--help-navy);
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.help-footer {
+  padding: 0 10px 10px;
+  text-align: center;
+
+  color: var(--help-muted);
+  font-size: 11px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 1100px) {
+  .help-topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .help-topic-card {
+    min-height: 245px;
+  }
+}
+
+@media (max-width: 800px) {
+  .help-hero {
+    min-height: 290px;
+    padding: 25px;
+  }
+
+  .help-heading h1 {
+    font-size: 27px;
+  }
+
+  .help-search-area h2 {
+    font-size: 23px;
+  }
+
+  .help-contact {
+    flex-wrap: wrap;
+  }
+
+  .help-contact-text {
+    min-width: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .help-page {
+    gap: 22px;
+  }
+
+  .help-hero {
+    min-height: 300px;
+    padding: 20px 16px;
+    border-radius: 13px;
+  }
+
+  .help-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .help-title-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 11px;
+  }
+
+  .help-heading h1 {
+    font-size: 22px;
+  }
+
+  .help-heading p {
+    font-size: 11px;
+  }
+
+  .help-search-area {
+    margin-top: 25px;
+  }
+
+  .help-search-area h2 {
+    font-size: 20px;
+    margin-bottom: 13px;
+  }
+
+  .help-search {
+    min-height: 48px;
+    padding-left: 12px;
+    gap: 8px;
+  }
+
+  .help-search input {
+    font-size: 11px;
+  }
+
+  .help-search button {
+    min-height: 37px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .help-section-heading {
+    gap: 9px;
+  }
+
+  .help-section-heading h2 {
+    font-size: 17px;
+  }
+
+  .help-section-heading p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .help-topic-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .help-topic-card {
+    min-height: 230px;
+  }
+
+  .help-topic-image {
+    height: 120px;
+  }
+
+  .help-topic-title h3 {
+    font-size: 14px;
+  }
+
+  .help-faq-item summary {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .help-faq-item > p {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .help-contact {
+    padding: 22px 18px;
+    gap: 10px;
+  }
+
+  .help-contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .help-contact-text {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .help-contact-text h2 {
+    font-size: 20px;
+  }
+
+  .help-contact-text p {
+    font-size: 12px;
+  }
+
+  .help-contact-button {
+    width: 100%;
+  }
+}

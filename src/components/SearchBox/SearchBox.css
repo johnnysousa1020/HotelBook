@@ -1,0 +1,200 @@
+.search-box{
+    display: grid;
+    grid-template-columns: minmax(190px, 1.5fr) minmax(155px, 1fr) minmax(120px, 0.8fr) auto;
+    align-items: center;
+    gap: 0;
+    width: 100%;
+    margin-top: 0;
+    padding: 8px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #edf0f5;
+    border-radius: 15px;
+}
+
+.search-field{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px 14px;
+    border-right: 1px solid #e8edf3;
+}
+
+.search-field-icon{
+    flex-shrink: 0;
+    font-size: 18px;
+}
+
+.search-field-content{
+    flex: 1;
+    min-width: 0;
+}
+
+.search-field label{
+    display: block;
+    margin-bottom: 6px;
+    color: #718096;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.search-field input{
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #071426;
+    font-family: inherit;
+    font-weight: 13px;
+    font-weight: 600;
+}
+
+.search-button input::placeholder{
+    color: #9aa5b5;
+    opacity: 1;
+    font-weight: 400;
+}
+
+.search-field input:focus-visible{
+    outline: 2px solid #1769ff;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.search-field p{
+    color: #071426;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.date-field input{
+    font-size: 12px;
+}
+
+.guestes-field{
+    border-right: none;
+}
+
+.guestss-control{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.guestss-control button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border: 1px solid #dce4ef;
+    border-radius: 8px;
+    background: #fff;
+    color: #1769ff;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.guestss-control button:hover:not(:disabled){
+    border-color: #1769ff;
+    background: #eff5ff;
+}
+
+.guestss-control button:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.guestss-control span{
+    min-width: 14px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #071426;
+}
+
+.search-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 11px;
+    background: #1769ff;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.search-button:hover{
+    transform: translateY(-1px);
+    background: #0d58df;
+}
+
+.search-button:focus-visible{
+    outline: 3px solid #9fc1ff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+    .search-box{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .search-field{
+        border-right: none;
+        border-bottom: 1px solid #edf0f5;
+    }
+
+    .search-button{
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+}
+
+@media (max-width: 550px) {
+    .search-box{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2px;
+        padding: 8px;
+    }
+
+    .search-field{
+        padding: 9px 8px;
+        gap: 8px;
+    }
+
+    .search-field-icon{
+        font-size: 16px;
+    }
+
+    .search-field label{
+        margin-bottom: 3px;
+    }
+
+    .search-field input, .date-field input{
+        font-size: 14px;
+    }
+
+    .guestes-field{
+        border-bottom: none;
+    }
+
+    .search-button{
+        min-height: 44px;
+        margin-top: 5px;
+    }
+}

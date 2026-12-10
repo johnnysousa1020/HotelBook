@@ -1,0 +1,82 @@
+.attraction-card{
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e7eaf0;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(7, 26, 46, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.attraction-card:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(7, 26, 46, 0.1);
+}
+
+.attraction-card-image{
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #edf1f6;
+}
+
+.attraction-card-image img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.attraction-card:hover .attraction-card-image img{
+    transform: scale(1.04);
+}
+
+.attraction-image-placeholder{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    height: 100%;
+    color: #9a783c;
+    font-size: 12px;
+}
+
+.attraction-card-content{
+    padding: 14px;
+}
+
+.attraction-card-content h3{
+    margin: 0 0 8px;
+    color: #071a2e;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.attraction-card-content p{
+    margin: 0 0 12px;
+    color: #697789;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.attraction-destination{
+    display: inline-block;
+    align-items: center;
+    gap: 5px;
+    color: #a77a30;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.attraction-destination svg{
+    flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .attraction-card, .attraction-card-image img{
+        transition: none;
+    }
+}

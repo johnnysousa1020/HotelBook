@@ -1,0 +1,86 @@
+.favorites-page{
+    flex: 1;
+    min-width: 0;
+    padding: 35px 45px;
+}
+
+.favorites-heading{
+    margin-bottom: 30px;
+}
+
+.favorites-label{
+    color: #1769ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.favorites-heading h1{
+    margin-top: 10px;
+    color: #071426;
+    font-size: 30px;
+}
+
+.favorites-heading p{
+    margin-top: 8px;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.favorites-grid{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.favorites-empty{
+    max-width: 520px;
+    margin: 70px auto;
+    padding: 35px;
+    text-align: center;
+    background: white;
+    border: 1px solid #edf1f6;
+    border-radius: 20px;
+}
+
+.favorites-empty > span{
+    display: inline-block;
+    width: 64px;
+    height: 64px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eef5ff;
+    color: #1769ff;
+    font-size: 36px;
+}
+
+.favorites-empty h2{
+    margin-top: 20px;
+    color: #071426;
+    font-size: 20px;
+}
+
+.favorites-empty p{
+    margin-top: 10px;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .favorites-page{
+        padding: 25px 20px;
+    }
+
+    .favorites-grid{
+        justify-content: center;
+    }
+
+    .favorites-grid .hotel-card{
+        width: 100%;
+        min-width: 0;
+    }
+}

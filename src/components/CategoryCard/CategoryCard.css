@@ -1,0 +1,78 @@
+.category-card{
+    min-width: 190px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #edf1f6;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transition: 0.3s;
+}
+
+.category-card:hover{
+    transform: translateY(-5px);
+    border-color: #1769ff;
+    box-shadow: 0 10px 25px rgba(7, 20, 38, 0.08);
+}
+
+.category-icon{
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef5ff;
+    border-radius: 14px;
+    font-size: 24px;
+}
+
+.category-content h3{
+    font-size: 16px;
+    color: #071426;
+}
+
+.category-content p{
+    margin-top: 6px;
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.category-card button{
+    align-items: flex-end;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #1769ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card button:hover{
+    transform: translateX(3px);
+}
+
+.category-card.selected{
+    border-color: #1769ff;
+    box-shadow: 0 10px 25px rgba(7, 20, 38, 0.10);
+    background: #f7faff;
+}
+
+.category-card.selected .category-icon{
+    background: #dceaff;
+}
+
+.category-card.selected button{
+    background: #071426;
+}
+
+.category-hotel-count{
+    display: inline-block;
+    margin-top: 10px;
+    color: #1769ff;
+    font-size: 11px;
+    font-weight: 600;
+}
